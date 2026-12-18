@@ -1,0 +1,17 @@
+
+{
+  "version": 1,
+  "updated": "2026-12-19",
+  "academy": "Learning English by Nisal Dananjana",
+  "message": "Welcome to your daily English learning academy!",
+  "lessons": {
+    "Grade 6": [],
+    "Grade 7": [],
+    "Grade 8": [],
+    "Grade 9": [],
+    "Grade 10": [],
+    "O/L": [],
+    "A/L": [],
+    "Spoken English": []
+  }
+}
