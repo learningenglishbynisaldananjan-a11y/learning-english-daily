@@ -1,17 +1,152 @@
-
 {
-  "version": 1,
+  "version": 2,
   "updated": "2026-12-19",
   "academy": "Learning English by Nisal Dananjana",
-  "message": "Welcome to your daily English learning academy!",
+  "message": "Fresh class-wise English practice lessons",
   "lessons": {
-    "Grade 6": [],
-    "Grade 7": [],
-    "Grade 8": [],
-    "Grade 9": [],
-    "Grade 10": [],
-    "O/L": [],
-    "A/L": [],
-    "Spoken English": []
+    "Grade 6": [
+      {
+        "v": "curious – wanting to know more; collect – bring things together; carefully – with attention; discover – find something new; neighbour – a person living nearby",
+        "g": "Choose the correct verb: My friends _____ in the school garden every Friday.",
+        "opts": [
+          "works",
+          "work",
+          "working"
+        ],
+        "ans": 1,
+        "rule": "Use the base verb with a plural subject such as 'my friends'.",
+        "read": "On Saturday, Anu and her brother visited their neighbour, who had started a small garden. She showed them how to plant beans in reused containers. The children watered the plants carefully and wrote labels for each pot. Before leaving, they promised to return and help collect dry leaves for compost.",
+        "q": "What did the children promise to collect?",
+        "a": "They promised to collect dry leaves for compost.",
+        "w": "Write 6–8 sentences about a helpful activity you can do in your neighbourhood.",
+        "s": "Describe a plant or animal you find interesting. Say where it lives and why you like it."
+      }
+    ],
+    "Grade 7": [
+      {
+        "v": "reduce – make smaller; reusable – able to be used again; separate – keep apart; litter – rubbish left in public places; encourage – give support",
+        "g": "Choose the correct form: We should _____ plastic bags whenever possible.",
+        "opts": [
+          "reuse",
+          "reused",
+          "reusing"
+        ],
+        "ans": 0,
+        "rule": "After 'should', use the base form of the verb.",
+        "read": "The eco-club at Hillview School noticed that many students threw paper and plastic into the same bin. The members prepared colourful labels and explained how to separate waste. They also encouraged students to bring reusable water bottles. After a month, the school sent less rubbish to the local disposal site.",
+        "q": "What two actions did the eco-club encourage?",
+        "a": "They encouraged students to separate waste and bring reusable water bottles.",
+        "w": "Write 80–100 words explaining three ways students can reduce waste at school.",
+        "s": "Talk about one environmental problem in your area and suggest a practical solution."
+      }
+    ],
+    "Grade 8": [
+      {
+        "v": "reliable – able to be trusted; source – where information comes from; verify – check that something is true; misleading – giving a wrong impression; evidence – facts that support an idea",
+        "g": "Choose the correct sentence.",
+        "opts": [
+          "She suggested to check the source.",
+          "She suggested checking the source.",
+          "She suggested check the source."
+        ],
+        "ans": 1,
+        "rule": "The verb 'suggest' is commonly followed by a gerund (-ing form).",
+        "read": "A group of students prepared a presentation about healthy eating. While searching online, they found two websites giving different advice. Instead of choosing the first result, they checked who had written each article and looked for evidence from trusted health organisations. Their teacher praised them for thinking carefully before sharing information.",
+        "q": "How did the students decide which information to trust?",
+        "a": "They checked the authors and looked for evidence from trusted organisations.",
+        "w": "Write 100–120 words about why students should check information before sharing it online.",
+        "s": "Explain how you decide whether information on the internet is reliable."
+      }
+    ],
+    "Grade 9": [
+      {
+        "v": "initiative – the ability to act without being told; collaborate – work together; outcome – result; obstacle – difficulty; sustainable – able to continue without causing harm",
+        "g": "Choose the best connector: _____ the project was challenging, the team completed it successfully.",
+        "opts": [
+          "Despite",
+          "Although",
+          "Because of"
+        ],
+        "ans": 1,
+        "rule": "Although is followed by a subject and verb; despite is followed by a noun or -ing form.",
+        "read": "When the community library began losing visitors, a group of teenagers proposed a reading afternoon. They collaborated with volunteers, arranged a quiet reading space and invited younger children to listen to stories. The first event attracted only a few families, but the organisers collected feedback and improved the programme. Over time, the activity became a regular community event.",
+        "q": "How did the organisers improve the programme?",
+        "a": "They collected feedback and used it to improve the programme.",
+        "w": "Write 120–150 words about an initiative that could improve life in your community.",
+        "s": "Give a short talk about a time when teamwork helped solve a problem."
+      }
+    ],
+    "Grade 10": [
+      {
+        "v": "evaluate – judge the value or quality; significant – important; access – opportunity to use; distraction – something that takes attention away; balanced – considering different needs",
+        "g": "Choose the correct reported speech: Nadeesha said, “I have finished my assignment.”",
+        "opts": [
+          "Nadeesha said she has finished her assignment.",
+          "Nadeesha said she had finished her assignment.",
+          "Nadeesha said I finished my assignment."
+        ],
+        "ans": 1,
+        "rule": "In standard reported speech, the present perfect usually changes to the past perfect after a past reporting verb.",
+        "read": "Online learning gives students access to videos, digital libraries and practice activities. It can be especially useful for learners who need to review a difficult topic more than once. However, notifications and unrelated websites may become distractions. Students benefit most when they plan their study time, choose reliable resources and take regular breaks.",
+        "q": "Name two habits that help students benefit from online learning.",
+        "a": "Planning study time, choosing reliable resources and taking regular breaks (any two).",
+        "w": "Write 150–180 words discussing how students can use technology responsibly for education.",
+        "s": "Present both advantages and disadvantages of learning through the internet."
+      }
+    ],
+    "O/L": [
+      {
+        "v": "contribute – give or add; preserve – protect from harm; consequence – a result; implement – put a plan into action; awareness – knowledge or understanding",
+        "g": "Choose the correct passive sentence: The council will repair the road next month.",
+        "opts": [
+          "The road will repair next month.",
+          "The road will be repaired next month.",
+          "The road is repaired next month by them."
+        ],
+        "ans": 1,
+        "rule": "Future simple passive: will be + past participle.",
+        "read": "Public transport plays an important role in reducing traffic congestion. When buses and trains are reliable, more people may choose them instead of travelling in separate private vehicles. Nevertheless, services must be safe, affordable and frequent. Investment alone is not enough; transport authorities should also listen to passengers and improve routes according to community needs.",
+        "q": "What conditions can encourage people to use public transport?",
+        "a": "Services should be reliable, safe, affordable and frequent.",
+        "w": "Write an O/L-style essay of 180–200 words on how public transport can be improved in Sri Lanka.",
+        "s": "Speak for two minutes about a change that would make your town a better place to live."
+      }
+    ],
+    "A/L": [
+      {
+        "v": "scrutinise – examine closely; implication – a possible effect; equitable – fair; constraint – a limiting condition; substantiate – support with evidence",
+        "g": "Choose the sentence with correct inversion.",
+        "opts": [
+          "Only after the results were published did the researchers explain the method.",
+          "Only after the results were published the researchers did explain the method.",
+          "Only after were published the results the researchers explained the method."
+        ],
+        "ans": 0,
+        "rule": "When a restrictive expression such as 'only after' begins a sentence, the main clause uses subject–auxiliary inversion.",
+        "read": "Public policy decisions often involve competing priorities. A proposal may appear economically efficient while creating unequal effects across communities. For this reason, decision-makers should scrutinise not only overall outcomes but also how costs and benefits are distributed. Transparent consultation, reliable evidence and opportunities for review can strengthen public confidence and reveal unintended consequences.",
+        "q": "Why should decision-makers examine how costs and benefits are distributed?",
+        "a": "Because an apparently efficient proposal may affect communities unequally.",
+        "w": "Write 250–300 words evaluating whether economic efficiency should take priority over social equity in public policy.",
+        "s": "Deliver a structured argument on the responsibilities of governments when introducing new technology."
+      }
+    ],
+    "Spoken English": [
+      {
+        "v": "Would you mind…? – a polite way to make a request; As far as I know – introduce what you believe; Could you clarify? – ask for more explanation; I see what you mean – show understanding; To be honest – introduce a sincere opinion",
+        "g": "Choose the most natural response: “Would you mind opening the window?”",
+        "opts": [
+          "Not at all. I’ll open it.",
+          "Yes, I opening.",
+          "I mind not window."
+        ],
+        "ans": 0,
+        "rule": "'Not at all' is a polite way to accept a request phrased with 'Would you mind…?'.",
+        "read": "A: Excuse me, could you tell me whether this bus goes to the town centre? B: Yes, it does, but it stops near the market. A: Would you mind telling me where I should get off? B: Not at all. Get off after the library. A: Thank you. That is very helpful. B: You’re welcome. Have a good journey!",
+        "q": "Where should the passenger get off?",
+        "a": "The passenger should get off after the library.",
+        "w": "Write a dialogue of 10–12 lines between a visitor and a local person asking for directions.",
+        "s": "Role-play asking for and giving directions. Then repeat the conversation using more polite expressions."
+      }
+    ]
   }
 }
